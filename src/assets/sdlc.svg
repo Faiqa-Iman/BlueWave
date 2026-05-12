@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="Software Development Life Cycle">
+  <defs>
+    <style>
+      .stage { fill: #0b9ddc; }
+      .text { font: 700 16px sans-serif; fill: #fff; stroke: none; }
+      .arrow { stroke: #0b9ddc; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0b9ddc" />
+    </marker>
+  </defs>
+
+  <!-- Stages -->
+  <circle class="stage" cx="100" cy="200" r="45" />
+  <text class="text" x="100" y="200" text-anchor="middle" dominant-baseline="middle">Plan</text>
+
+  <circle class="stage" cx="250" cy="200" r="45" />
+  <text class="text" x="250" y="200" text-anchor="middle" dominant-baseline="middle">Design</text>
+
+  <circle class="stage" cx="400" cy="200" r="45" />
+  <text class="text" x="400" y="200" text-anchor="middle" dominant-baseline="middle">Build</text>
+
+  <circle class="stage" cx="550" cy="200" r="45" />
+  <text class="text" x="550" y="200" text-anchor="middle" dominant-baseline="middle">Test</text>
+
+  <circle class="stage" cx="700" cy="200" r="45" />
+  <text class="text" x="700" y="200" text-anchor="middle" dominant-baseline="middle">Deploy</text>
+
+  <!-- Arrows -->
+  <path class="arrow" d="M 145 200 L 205 200" />
+  <path class="arrow" d="M 295 200 L 355 200" />
+  <path class="arrow" d="M 445 200 L 505 200" />
+  <path class="arrow" d="M 595 200 L 655 200" />
+
+  <!-- Loop back arrow -->
+  <path class="arrow" d="M 700 255 C 700 330, 100 330, 100 255" />
+</svg>

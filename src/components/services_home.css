@@ -1,0 +1,65 @@
+.animate-card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.animate-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.animate-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.animate-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+.animate-card img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.animate-card:hover img {
+  transform: scale(1.1) rotate(5deg);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+.animate-card h5 {
+  transition: color 0.3s ease;
+}
+
+.animate-card:hover h5 {
+  color: #0b9ddc;
+}
+
+.animate-card p {
+  transition: color 0.3s ease;
+  color: #666;
+}
+
+.animate-card:hover p {
+  color: #333;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-card {
+  padding: 2rem;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  margin-bottom: 2rem;
+  border: 2px solid transparent;
+}
+
+.animate-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(11, 157, 220, 0.2);
+  border: 2px solid #0b9ddc;
+}

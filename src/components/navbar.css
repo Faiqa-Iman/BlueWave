@@ -1,0 +1,245 @@
+.app-navbar {
+    background: #ffffff !important;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 1rem 2rem;
+    position: relative;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #0b9ddc;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.brand:hover {
+    transform: scale(1.05);
+}
+
+.brand.active {
+    transform: scale(1.05);
+}
+
+.brand-logo {
+    height: 40px;
+    width: auto;
+    filter: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 0.6rem;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: #000000;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    position: relative;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #0b9ddc;
+    background-color: rgba(11, 157, 220, 0.12);
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    background-color: rgba(11, 157, 220, 0.12);
+    color: #0b9ddc;
+    border-bottom: 3px solid #0b9ddc;
+}
+
+.btn-signup {
+    background-color: #0b9ddc;
+    border: 2px solid #0b9ddc;
+    color: white;
+    border-radius: 8px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    white-space: nowrap;
+    min-width: 110px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-signup:hover {
+    background-color: white;
+    color: #0b9ddc;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-signup.active {
+    background-color: white;
+    color: #0b9ddc;
+    border-bottom: none;
+}
+
+/* Icon Links */
+.nav-icon-link {
+    text-decoration: none;
+    color: #000000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-icon-link:hover {
+    color: #087fb2;
+    background-color: rgba(11, 157, 220, 0.12);
+}
+
+.icon-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+/* Badge for cart/favorites count */
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #0b9ddc;
+    color: white;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    border: 2px solid white;
+}
+
+/* Mobile Menu Icon */
+.menu-icon {
+    display: none;
+    color: #0b9ddc;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+    .nav-container {
+        padding: 1rem 1.5rem;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: #ffffff !important;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+        padding: 0;
+        margin: 0;
+        border-top: 2px solid rgba(11, 157, 220, 0.2);
+    }
+
+    .nav-links.active {
+        max-height: 500px;
+        padding: 1rem 0;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 1rem 1.5rem;
+        border-radius: 0;
+    }
+
+    .nav-link {
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-link.active {
+        border-bottom: none;
+        border-left: 4px solid #0b9ddc;
+        padding-left: calc(1.5rem - 4px);
+    }
+
+    .brand {
+        font-size: 1.3rem;
+    }
+
+    .brand-logo {
+        height: 35px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav-container {
+        padding: 1rem;
+    }
+
+    .nav-links {
+        gap: 0;
+    }
+
+    .badge {
+        width: 20px;
+        height: 20px;
+        font-size: 0.65rem;
+    }
+
+    .icon-wrapper {
+        font-size: 1.1rem;
+    }
+}

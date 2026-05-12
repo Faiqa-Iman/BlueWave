@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/logo.png">
+  <title>Login | BlueWave </title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="auth-card">
+      <div class="card-left">
+        <div class="overlay">
+          <div class="flex-row">
+            <img class="logo" alt = "" src="/logo.png" />
+            <div class="company-name">BlueWave</div>
+          </div>
+          <p class="description">
+            Powering next-gen software solutions with speed, precision, and
+            style. At <i>BlueWave</i>, we build reliable and smart digital
+            products that help businesses grow faster.
+          </p>
+          <p class="footer-text">
+            © 2025 BlueWave Software Pvt. Ltd. All rights reserved.
+          </p>
+        </div>
+      </div>
+
+      <div class="card-right">
+        <h2 class="title">Login</h2>
+        <form class="auth-form">
+          <div class="field">
+            <label for = "email">Email</label>
+            <input id = "email" type="email" placeholder="gmail@example.com" />
+          </div>
+
+          <div class="field">
+            <label for = "pass">Password</label>
+            <input id = "pass" type="password" placeholder="••••••••" />
+          </div>
+
+          <button class="auth-button" onclick="location.href='/Home/home.html'"> Login </button>
+
+
+          <p class="flex-between">
+            <a class="forget-password" href="forgot.html">Forgot Password?</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

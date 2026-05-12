@@ -1,0 +1,184 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(#638fba, #212e37);
+}
+
+.auth-card {
+  width: min(1200px, 90vw);
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-left {
+  position: relative;
+  flex: 1;
+  min-height: 540px;
+  background-image: url("https://plus.unsplash.com/premium_photo-1710193817300-a2edf01839e8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fGdyYWRpZW50JTIwYmFja2dyb3VuZCUyMGJsYWNrJTIwdG8lMjBibHVlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=900"),
+    linear-gradient(135deg, #28689c, #06b6d4);
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  background: rgba(255, 253, 253, 0.2);
+  color: #ffffff;
+  height: 100%;
+  padding: 20px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  filter: brightness(0) saturate(100%) invert(41%) sepia(96%) saturate(1066%) hue-rotate(172deg) brightness(94%) contrast(96%);
+}
+
+.company-name {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  margin-top: 30px;
+}
+
+.card-left .footer-text {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.card-right {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.title {
+  font-size: 1.5rem;
+  color: #212e37;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.field {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-size: 0.9rem;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  background-color: #0b9ddc;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.auth-button:hover {
+  opacity: 0.9;
+}
+
+.auth-button:active {
+  opacity: 1;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.forget-password {
+  font-size: 15px;
+  margin-top: 10px;
+  color: #0b9ddc;
+  font-weight: 600;
+}
+
+.forget-password:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .auth-card {
+    flex-direction: column;
+  }
+
+  .card-left {
+    min-height: 300px;
+  }
+
+  .card-right {
+    padding: 32px 26px 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .auth-page {
+    padding: 18px 12px 28px;
+  }
+
+  .title {
+    font-size: 1.4rem;
+  }
+
+  .field label {
+    font-size: 0.9rem;
+  }
+}

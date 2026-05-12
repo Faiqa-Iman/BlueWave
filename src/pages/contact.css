@@ -1,0 +1,245 @@
+body {
+  padding-top: 0;
+}
+
+.contact-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 80px 0;
+}
+.contact-hero .text-primary {
+  color: #0b9ddc !important;
+}
+.contact-section .text-primary {
+  color: #0b9ddc !important;
+}
+
+.flexbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-info-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  text-align: center;
+  border: 2px solid transparent;
+  height: 100%;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(13, 110, 253, 0.2);
+  border: 2px solid #0b9ddc;
+}
+
+.contact-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.contact-info-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #212e37;
+  transition: color 0.3s ease;
+}
+
+.contact-info-card:hover h3 {
+  color: #0b9ddc;
+}
+
+.contact-info-card p {
+  color: #6b7280;
+  line-height: 1.8;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.contact-info-card a {
+  color: #6b7280;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-info-card a:hover {
+  color: #0b9ddc;
+}
+
+.contact-form-card {
+  background: white;
+  padding: 30px 35px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #0b9ddc 0%, #19c3ff 100%);
+}
+
+.contact-form-card h2 {
+  color: #212e37;
+  font-weight: 700;
+  font-size: 2.5rem;
+}
+
+.contact-form-card .text-muted {
+  font-size: 1.1rem;
+  color: #6b7280 !important;
+}
+
+.contact-form-card .form-control {
+  padding: 15px 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #f9fafb;
+}
+
+.contact-form-card .form-control:focus {
+  border-color: #0b9ddc;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+  outline: none;
+  background: white;
+  transform: translateY(-2px);
+}
+
+.contact-form-card textarea.form-control {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.contact-form-card .btn-primary {
+  padding: 15px 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0b9ddc 0%, #19c3ff 100%);
+  border: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+.contact-form-card .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(13, 110, 253, 0.4);
+}
+
+.footer {
+  background: #212e37;
+  color: white;
+  padding: 50px 20px 10px 20px;
+  width: 100%;
+  margin: 0;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  width: 100vw;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.footer-logo h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.footer-logo img {
+  height: 40px;
+  width: 40px;
+}
+
+.footer-links,
+.footer-services ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-services {
+  text-align: left;
+}
+
+.footer-links li,
+.footer-services li {
+  margin: 6px 0;
+}
+
+.footer-servic a {
+  color: white;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #0b9ddc;
+}
+
+.footer-services h4,
+.footer-services h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #0b9ddc;
+  text-align: left;
+}
+
+.footer-services li {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  text-align: left;
+}
+
+.footer-text {
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.7;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}
+
+.footer-services ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.footer-links a,
+.footer-services a,
+.footer-services ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-services a:hover,
+.footer-services ul li a:hover {
+  color: #0b9ddc;
+}

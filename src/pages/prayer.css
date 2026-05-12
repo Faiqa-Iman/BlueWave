@@ -1,0 +1,175 @@
+.prayer-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding-bottom: 80px;
+}
+
+.prayer-hero {
+  background:
+    linear-gradient(135deg, rgba(11, 157, 220, 0.85) 0%, rgba(25, 195, 255, 0.85) 100%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='900' viewBox='0 0 1600 900'><rect width='1600' height='900' fill='%23f8fafc'/><rect x='260' y='120' width='1080' height='660' rx='36' fill='%230b9ddc'/><rect x='300' y='160' width='1000' height='580' rx='28' fill='%2319c3ff'/><rect x='360' y='220' width='880' height='460' rx='22' fill='%23e0f2fe'/><path d='M800 260c-80 0-140 60-140 140h280c0-80-60-140-140-140z' fill='%230b9ddc'/><path d='M800 300c-60 0-105 45-105 105h210c0-60-45-105-105-105z' fill='%2319c3ff'/><rect x='420' y='520' width='760' height='30' rx='15' fill='%230b9ddc'/><rect x='420' y='580' width='760' height='30' rx='15' fill='%230b9ddc'/><rect x='420' y='640' width='760' height='30' rx='15' fill='%230b9ddc'/><circle cx='210' cy='260' r='36' fill='%23ffffff' stroke='%2301233a' stroke-width='6'/><path d='M210 300c-60 0-100 45-100 110v150h200V410c0-65-40-110-100-110z' fill='%23ffffff' stroke='%2301233a' stroke-width='6'/><path d='M155 560c-30 28-50 80-55 145h80c6-38 20-68 40-90v-55z' fill='%23ffffff' stroke='%2301233a' stroke-width='6'/><path d='M265 560c30 28 50 80 55 145h-80c-6-38-20-68-40-90v-55z' fill='%23ffffff' stroke='%2301233a' stroke-width='6'/></svg>");
+  background-size: contain;
+  background-position: right center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.prayer-hero-content h1 {
+  font-size: 2.1rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.prayer-hero-content h1 span {
+  color: #d9f0ff;
+}
+
+.prayer-hero-content p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.prayer-container {
+  max-width: 1000px;
+  margin: -40px auto 0;
+  padding: 0 20px;
+  display: grid;
+  gap: 24px;
+}
+
+.prayer-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.prayer-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0b9ddc;
+}
+
+.prayer-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  font-size: 0.95rem;
+  background: #f8fbff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.prayer-form input:focus {
+  outline: none;
+  border-color: #0b9ddc;
+  box-shadow: 0 0 0 3px rgba(11, 157, 220, 0.15);
+}
+
+.prayer-button {
+  align-self: end;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #0b9ddc 0%, #19c3ff 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prayer-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(11, 157, 220, 0.3);
+}
+
+.prayer-card {
+  background: white;
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+.prayer-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.prayer-card-header h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #0b9ddc;
+  font-weight: 700;
+}
+
+.prayer-card-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+}
+
+.prayer-method {
+  background: #d9f0ff;
+  color: #0b9ddc;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.prayer-time {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prayer-time:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(148, 163, 184, 0.2);
+}
+
+.prayer-time span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.prayer-time strong {
+  font-size: 1.2rem;
+  color: #0f172a;
+  font-weight: 400;
+}
+
+.prayer-status {
+  color: #64748b;
+}
+
+.prayer-status.error {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .prayer-hero-content h1 {
+    font-size: 2.1rem;
+  }
+}
